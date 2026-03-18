@@ -1,0 +1,6 @@
+PySide6
+pynput
+pyautogui
+pywinauto
+selenium
+PyInstaller
